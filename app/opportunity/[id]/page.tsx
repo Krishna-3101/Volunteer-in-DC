@@ -290,7 +290,7 @@ export default function OpportunityDetailPage() {
                   className="w-full mb-4"
                   onClick={() => setIsModalOpen(true)}
                 >
-                  I'm Interested
+                  I&apos;m Interested
                 </Button>
                 <Button
                   variant="outline"

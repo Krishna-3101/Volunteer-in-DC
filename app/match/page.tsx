@@ -15,7 +15,7 @@ export default function MatchPage() {
             Find Your Perfect Match
           </h1>
           <p className="text-xl text-slate-600 max-w-2xl mx-auto">
-            Answer a few questions and we'll find the best volunteer opportunities for you in under 60 seconds.
+            Answer a few questions and we&apos;ll find the best volunteer opportunities for you in under 60 seconds.
           </p>
         </div>
 

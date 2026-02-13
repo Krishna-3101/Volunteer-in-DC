@@ -186,7 +186,7 @@ Generate:
 
 The email should include:
 - Brief introduction
-- Why they're interested (reference their skills/causes)
+- Why they&apos;re interested (reference their skills/causes)
 - Preferred availability
 - Request for next steps
 - Thank you
